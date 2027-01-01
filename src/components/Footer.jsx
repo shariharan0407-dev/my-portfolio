@@ -8,7 +8,7 @@ function Footer() {
         <div className="footer-copy">
           <div>
             <p className="footer-title">thanks for stopping by.</p>
-            <p className="footer-subtitle">made with care, caffine and a good playlist.</p>
+            <p className="footer-subtitle">made with care, caffeine and a good playlist.</p>
           </div>
           <nav className="social-links" aria-label="Social links">
             <a href="mailto:ihariharan47@gmail.com">Email</a>
