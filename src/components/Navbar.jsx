@@ -16,7 +16,7 @@ function Navbar() {
         </NavLink>
         <a href="mailto:ihariharan47@gmail.com">Email me</a>
         <a
-          href="https://drive.google.com/drive/u/0/folders/1gc5YCqcBjetG13JXQwlzpVmn1PSsPr8w"
+          href="https://drive.google.com/file/d/1M_uM6VIaKyCZCrVieLWU-BzYTjDCovEr/view?usp=sharing"
           target="_blank"
           rel="noreferrer"
         >
